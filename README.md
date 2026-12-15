@@ -49,6 +49,7 @@ The lab covers network reconnaissance, port and service scanning, vulnerability 
 Network-Reconnaissance-and-Traffic-Analysis-Lab/
 ├── screenshots/
 ├── reports/
+├── document/
 └── README.md
 ```
 
